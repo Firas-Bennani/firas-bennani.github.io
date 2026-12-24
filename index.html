@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Firas Bennani - AI & Data Science Engineer (Agents, RAG, Vision)</title>
-<meta name="description" content="Firas Bennani — AI & Data Science engineering student. I build AI agents, RAG pipelines and computer-vision systems. Winner of the Thunders Engineering Excellence Award 2026.">
+<meta name="description" content="Firas Bennani — AI engineer (agents, RAG, computer vision, edge AI). Agentic AI intern in London, Data & AI consultant, 2 international hackathon distinctions in 2026. Open to AI roles and internships.">
 <meta name="theme-color" content="#070b14">
 <link rel="icon" href="logo.png">
 <link rel="preload" as="image" href="photo.webp">
@@ -323,6 +323,61 @@ nav.main a:hover::after{transform:scaleX(1);transform-origin:left}
 .verdict.on{opacity:1}
 .verdict b{color:var(--cyan);font-weight:500}
 
+
+/* hackathon cards & AI/engineering split */
+.hk{padding-top:0}
+.hk .award-card{margin-top:0}
+.hk-top{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:30px}
+.rank{display:inline-flex;align-items:center;gap:16px;padding:10px 20px 10px 10px;border:1px solid rgba(232,199,112,.5);background:linear-gradient(120deg,rgba(232,199,112,.14),rgba(232,199,112,.03))}
+.rank .rank-n{width:62px;height:62px;border-radius:50%;display:grid;place-items:center;flex:none;background:radial-gradient(circle at 35% 30%,#fff3c4,var(--gold) 55%,#8a6a1c);color:#2a1d02;font-family:var(--f-display);font-size:26px;font-weight:600;box-shadow:0 0 34px rgba(232,199,112,.45);animation:medal 3s ease-in-out infinite}
+.rank .rank-n sup{font-size:.45em}
+@keyframes medal{50%{transform:rotate(-8deg) scale(1.05)}}
+.rank b{display:block;font-size:17px}
+.rank small{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.rank.alt{border-color:rgba(79,140,255,.45);background:linear-gradient(120deg,rgba(79,140,255,.14),rgba(79,140,255,.03))}
+.rank.alt .rank-n{background:radial-gradient(circle at 35% 30%,#d6e6ff,var(--acc) 60%,#1b3d8f);color:#fff;font-size:24px;animation:none}
+.hk-grid{display:grid;gap:36px}
+@media(min-width:1024px){.hk-grid{grid-template-columns:7fr 5fr;align-items:center}}
+.hk h3{font-family:var(--f-display);font-weight:400;font-size:clamp(2.6rem,6vw,5.2rem);letter-spacing:-.035em;line-height:.95;margin:16px 0 0}
+.hk h3 em{color:var(--acc)}
+.mine{color:var(--ink-soft);margin:16px 0 0;padding-left:14px;border-left:2px solid var(--acc);max-width:60ch}
+.mine b{color:var(--ink)}
+.intl{display:inline-block;background:var(--gold);color:#2a1d02;padding:3px 8px;margin-right:10px;font-weight:700}
+.hk-vis{border:1px solid var(--line);overflow:hidden;box-shadow:12px 12px 0 rgba(0,0,0,.45),0 0 70px -20px rgba(79,140,255,.4)}
+.hk-vis svg{display:block;width:100%;height:auto}
+.geo{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.08em;fill:#e8eef9}
+.sweep-g{transform-origin:180px 150px;animation:spin 4s linear infinite}
+.pin{animation:pinpop 3.6s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes pinpop{0%,100%{opacity:.25}20%,60%{opacity:1}}
+.ecg-line{stroke-dasharray:900;stroke-dashoffset:900;animation:ecg 3s linear infinite}
+@keyframes ecg{to{stroke-dashoffset:0}}
+.alert-g{animation:alertp 1.4s ease-in-out infinite}
+@keyframes alertp{50%{opacity:.45}}
+.yt{position:relative;display:block;aspect-ratio:16/9;border:1px solid var(--line);overflow:hidden;background:radial-gradient(circle at 50% 40%,#16305e,#070b14);box-shadow:12px 12px 0 rgba(0,0,0,.45);text-decoration:none}
+.yt img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease),filter .4s;filter:saturate(.9) brightness(.85)}
+.yt:hover img{transform:scale(1.05);filter:none}
+.yt-play{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:#ff0033;color:#fff;display:grid;place-items:center;box-shadow:0 0 0 0 rgba(255,0,51,.6);animation:ytpulse 2s infinite}
+.yt-play svg{width:32px;height:32px;margin-left:4px}
+@keyframes ytpulse{70%{box-shadow:0 0 0 22px rgba(255,0,51,0)}100%{box-shadow:0 0 0 0 rgba(255,0,51,0)}}
+.yt-cap{position:absolute;left:12px;bottom:10px;color:#fff;background:rgba(7,11,20,.7);padding:4px 8px}
+.ai-eng{display:grid;gap:22px;margin-top:40px}
+@media(min-width:900px){.ai-eng{grid-template-columns:1fr 1fr}}
+.ai-eng h4{font-family:var(--f-mono);font-weight:400;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin:0 0 4px}
+.ai-eng > div:first-child .tags li{border-color:rgba(79,140,255,.4);color:var(--ink)}
+.mastered{margin-top:28px;padding:20px 22px;border:1px solid rgba(94,230,208,.3);background:linear-gradient(120deg,rgba(94,230,208,.08),transparent)}
+.mastered .label{color:var(--cyan)}
+.mastered ul{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px}
+.mastered li{display:flex;align-items:center;gap:8px;font-weight:500}
+.mastered li::before{content:"✓";color:var(--cyan);font-weight:700}
+.stack2{display:grid;gap:4px 24px;margin-top:22px}
+@media(min-width:700px){.stack2{grid-template-columns:auto 1fr;align-items:start}}
+.stack2 > div{display:contents}
+.stack2 .label{padding-top:8px;color:var(--acc)}
+.stack2 .tags{margin:0 0 8px}
+.cert-link{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;text-decoration:none;padding:6px 12px;border:1px solid rgba(94,230,208,.45);border-radius:99px;color:var(--cyan);transition:all .25s}
+.cert-link svg{width:15px;height:15px}
+.cert-link:hover{background:var(--cyan);color:var(--dark)}
+
 /* education */
 .process{padding:clamp(90px,14vh,170px) 0;background:rgba(7,11,20,.95);border-top:1px solid var(--line)}
 .steps{display:grid;border-top:1px solid var(--line)}
@@ -593,8 +648,8 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
     <nav class="main" id="mainNav" aria-label="Primary">
       <ul>
         <li><a href="#exp-smartovate">Experience</a></li>
-        <li><a href="#awards">Awards</a></li>
-        <li><a href="#work">Work</a></li>
+        <li><a href="#awards">Hackathons</a></li>
+        <li><a href="#work">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -621,12 +676,12 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
       </div>
       <span class="chip" style="left:0%;top:58%"><span class="d"></span>Agent<em>deployed</em></span>
       <span class="chip" style="right:16%;top:12%;animation-delay:-2s"><span class="d" style="background:var(--acc)"></span>RAG<em>grounded</em></span>
-      <span class="chip" style="right:2%;top:70%;animation-delay:-4s"><span class="d" style="background:var(--gold)"></span>Award<em>won</em></span>
+      <span class="chip" style="right:2%;top:70%;animation-delay:-4s"><span class="d" style="background:var(--gold)"></span>2× intl.<em>awards</em></span>
     </div>
     <div class="veil veil-l"></div>
     <div class="shell">
       <div class="grid12"><div class="col-l">
-        <p class="label" data-fade>AI &amp; Data Science engineer / Tunis, working worldwide</p>
+        <p class="label" data-fade>AI engineer · agents, RAG &amp; computer vision / Tunis, working worldwide</p>
         <h1 class="display" data-split>Hi, I'm <em class="acc">Firas.</em></h1>
         <p class="sub" data-fade>I build AI agents, RAG pipelines and vision models that turn messy data into decisions that <em class="it">run themselves.</em></p>
         <div class="hero-row" style="margin-top:36px" data-fade>
@@ -650,13 +705,13 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
         <p class="label" data-fade>Proof, not promises</p>
         <h2 class="display" data-split>Shipped. Measured. <em class="acc">Rewarded.</em></h2>
       </div>
-      <p data-fade>From a multi-agent system in London to a winning industrial copilot built in a hackathon: every project ends with a number, not an adjective.</p>
+      <p data-fade>What an AI team gets: agents that run in production, models that hold up on unseen data, and a track record of delivering complete platforms under hackathon pressure.</p>
     </div>
     <div class="stats">
-      <div class="stat" data-fade><span class="label">Smartovate · London</span><div class="num"><span data-count="33">0</span><sup>%</sup></div><p>Time saved for users with a 3-agent AutoGen system.</p></div>
-      <div class="stat" data-fade><span class="label">AML · GNN</span><div class="num">&gt;<span data-count="95">0</span><sup>%</sup></div><p>False positives removed by a heterogeneous graph network.</p></div>
-      <div class="stat" data-fade><span class="label">Hackathon 2026</span><div class="num"><span data-count="1">0</span><sup>st</sup></div><p>International award: Thunders Engineering Excellence.</p></div>
-      <div class="stat" data-fade><span class="label">Languages</span><div class="num"><span data-count="4">0</span></div><p>Arabic, French (C2), English (C1), German (A2).</p></div>
+      <div class="stat" data-fade><span class="label">International hackathons</span><div class="num"><span data-count="2">0</span><sup>×</sup></div><p>Distinctions in 2026: Thunders Engineering Excellence Award (GOMYCODE × NVIDIA) and 4th place across the Arab world.</p></div>
+      <div class="stat" data-fade><span class="label">AI agents shipped</span><div class="num"><span data-count="20">0</span><sup>+</sup></div><p>Across 5 systems (AutoGen, LangGraph, n8n), always with a human validating the risky actions.</p></div>
+      <div class="stat" data-fade><span class="label">Smartovate · London</span><div class="num"><span data-count="33">0</span><sup>%</sup></div><p>User time saved by my multi-agent code-generation system.</p></div>
+      <div class="stat" data-fade><span class="label">AML · Graph AI</span><div class="num">&gt;<span data-count="95">0</span><sup>%</sup></div><p>False positives removed by a heterogeneous graph neural network.</p></div>
     </div>
   </div>
 </section>
@@ -667,11 +722,11 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
     <div class="veil veil-r"></div>
     <div class="shell"><div class="grid12"><div class="col-r">
       <p class="outline-num" data-fade>01</p>
-      <p class="label acc" style="margin-top:14px" data-fade>Experience 01 / 03 · London, UK</p>
+      <p class="label acc" style="margin-top:14px" data-fade>Experience 01 / 03 · London, UK · Internship</p>
       <h2 class="display h-chapter" data-split>Agentic AI <em class="acc">Intern</em></h2>
-      <div class="meta-row" data-fade><b>Smartovate</b><span class="pill">June 2026 – August 2026</span></div>
-      <p class="body-lg" data-fade>Designed and built collaborative multi-agent systems to automate complex data analysis, reporting and debugging workflows. A 3-agent team (planner, coder, reviewer) on AutoGen and Azure OpenAI (GPT-4), with a Streamlit interface and sandboxed execution in Docker. Delivered across 4 agile sprints, with prompt and token-cost optimisation, cutting user time by <b style="color:var(--ink)">33%</b>.</p>
-      <ul class="tags" data-fade><li>AutoGen</li><li>Azure OpenAI</li><li>GPT-4</li><li>Streamlit</li><li>Docker</li><li>Agile</li></ul>
+      <div class="meta-row" data-fade><b>Smartovate Ltd</b><span class="pill">July 2026 – August 2026</span><a class="cert-link" href="docs/Smartovate_internship_certificate.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13l2 2 4-4"/></svg>Internship certificate</a></div>
+      <p class="body-lg" data-fade>Built a collaborative multi-agent system for AI-assisted code generation: a planner, a coder and a reviewer agent on AutoGen and Azure OpenAI (GPT-4), running generated code safely in a Docker sandbox behind a Streamlit interface. Delivered in 4 agile sprints with prompt and token-cost optimisation: users spent <b style="color:var(--ink)">33% less time</b> on their tasks.</p>
+      <div class="stack2" data-fade><div><span class="label">AI</span><ul class="tags"><li>Multi-agent (AutoGen)</li><li>GPT-4 · Azure OpenAI</li><li>Prompt &amp; cost optimisation</li></ul></div><div><span class="label">Engineering</span><ul class="tags"><li>Docker sandbox</li><li>Streamlit</li><li>Agile · 4 sprints</li></ul></div></div>
     </div></div></div>
   </div>
 </section>
@@ -681,11 +736,11 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
     <div class="veil veil-l"></div>
     <div class="shell"><div class="grid12"><div class="col-l">
       <p class="outline-num" data-fade>02</p>
-      <p class="label acc" style="margin-top:14px" data-fade>Experience 02 / 03 · Part-time</p>
-      <h2 class="display h-chapter" data-split>AI Engineer &amp; <em class="acc">Data Consultant</em></h2>
-      <div class="meta-row" data-fade><b>EXDEV</b><span class="pill">Sep 2025 – Jun 2026 · Part-time</span></div>
-      <p class="body-lg" data-fade>Architected and deployed production-ready GenAI and multimodal systems for banking and healthcare. Automated complex data analysis and streamlined intricate workflows to drastically reduce operational processing times.</p>
-      <ul class="tags" data-fade><li>GenAI</li><li>Multimodal</li><li>Banking</li><li>Healthcare</li><li>Automation</li></ul>
+      <p class="label acc" style="margin-top:14px" data-fade>Experience 02 / 03 · Bizerte · Part-time, hybrid</p>
+      <h2 class="display h-chapter" data-split>Data &amp; AI <em class="acc">Consultant</em></h2>
+      <div class="meta-row" data-fade><b>EXdev Business</b><span class="pill">Sep 2025 – Jun 2026 · 10 months</span><a class="cert-link" href="docs/EXdev_work_certificate.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13l2 2 4-4"/></svg>Work certificate</a></div>
+      <p class="body-lg" data-fade>Member of the development team for 10 months. I helped design and evolve the AI components of a medical application, and owned part of the data work for a banking application: preparing, structuring and analysing the data, then turning it into information the app uses. Recommended by the founder for technical mastery and relevant solutions.</p>
+      <div class="stack2" data-fade><div><span class="label">AI</span><ul class="tags"><li>Medical AI</li><li>GenAI components</li><li>Data analysis</li></ul></div><div><span class="label">Engineering</span><ul class="tags"><li>Banking data pipelines</li><li>Data structuring</li><li>Python</li><li>Team delivery</li></ul></div></div>
     </div></div></div>
   </div>
 </section>
@@ -698,20 +753,20 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
       <p class="label acc" style="margin-top:14px" data-fade>Experience 03 / 03 · Part-time</p>
       <h2 class="display h-chapter" data-split>Web <em class="acc">Developer</em></h2>
       <div class="meta-row" data-fade><b>SBcom</b><span class="pill">June 2025 – July 2025</span></div>
-      <p class="body-lg" data-fade>Python, HTML and JavaScript for backend logic with Gradio-based frontends, delivering robust web solutions and intelligent interfaces.</p>
+      <p class="body-lg" data-fade>My first paid engineering role: Python and JavaScript backend logic with Gradio front ends, putting AI models behind simple web interfaces that real users could try.</p>
       <ul class="tags" data-fade><li>Python</li><li>JavaScript</li><li>HTML</li><li>Gradio</li></ul>
     </div></div></div>
   </div>
 </section>
 
 <!-- AWARDS -->
-<section class="chapter" id="awards" data-chapter="Awards" data-shape="5" style="height:150svh">
+<section class="chapter" id="awards" data-chapter="Hackathons" data-shape="5" style="height:150svh">
   <div class="stage">
     <div class="veil veil-c"></div>
     <div class="shell"><div class="grid12" style="justify-items:center"><div class="col-c">
-      <p class="label" data-fade>Awards · Come Build with AI · 27.09.2026</p>
+      <p class="label" data-fade>Hackathons &amp; awards · 4 in 2026 · 2 international distinctions</p>
       <h2 class="display" style="font-size:clamp(3rem,8vw,7.5rem);margin:20px auto 0;max-width:14ch" data-split>Built it. <em class="acc">Won it.</em></h2>
-      <p class="body-lg" style="margin:26px auto 0" data-fade>An international hackathon. Team lead of FACM, Centre Urbain Hackerspace, Tunisia.</p>
+      <p class="body-lg" style="margin:26px auto 0" data-fade>Four hackathons, four complete AI platforms: agents, vision, voice, digital twins and games, built and demoed in days. Here is what I shipped and what each one made me master.</p>
     </div></div></div>
   </div>
 </section>
@@ -726,11 +781,11 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
         <span class="partner nv"><img src="logos/nvidia.png" alt="NVIDIA" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"><b>NVIDIA</b></span>
         <span class="x">×</span>
         <span class="partner th"><img src="logos/thunders.png" alt="Thunders" onload="this.parentNode.classList.add('has-logo')" onerror="this.remove()"><b>Thunders</b></span>
-        <span class="label ev">Come Build with AI · 1st edition · 27 September 2026</span>
+        <span class="label ev"><span class="intl">International hackathon</span> Come Build with AI · 1st edition · 27 September 2026</span>
       </div>
       <div class="award-top">
         <div>
-          <div class="badge" data-fade><span class="medal">T</span><span><b>Thunders Engineering Excellence Award</b><small>Partner award · Sep 2026</small></span></div>
+          <div class="badge" data-fade><span class="medal">T</span><span><b>Thunders Engineering Excellence Award</b><small>International partner award · Sep 2026 · Team lead</small></span></div>
           <h3 data-split>Industrial<em>_Copilot</em></h3>
           <p class="lead" data-fade>An AI safety and operations copilot for factories. Six specialised agents monitor the plant in real time and correlate evidence instead of reacting to isolated alarms. A RAG-grounded LLM explains every risk and cites the plant's own safety procedures, and every risky action waits for human approval through n8n.</p>
           <div class="cta-row" data-fade>
@@ -779,13 +834,136 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
           </ul>
         </div>
       </div>
-      <ul class="tags" style="margin-top:44px" data-fade><li>Python</li><li>FastAPI</li><li>WebSockets</li><li>Isolation Forest</li><li>React</li><li>TypeScript</li><li>Three.js</li><li>n8n</li><li>RAG</li><li>Groq gpt-oss-120b</li><li>Gemini</li><li>pytest</li></ul>
+      <div class="ai-eng" data-fade>
+        <div><h4>AI used</h4><ul class="tags"><li>6-agent system · n8n</li><li>RAG · gemini-embedding</li><li>Groq gpt-oss-120b + Gemini fallback</li><li>Isolation Forest anomalies</li><li>Noisy-OR evidence fusion</li></ul></div>
+        <div><h4>Engineering</h4><ul class="tags"><li>FastAPI · WebSockets</li><li>React · TypeScript</li><li>Three.js digital twin</li><li>HMAC-signed messages</li><li>163 pytest tests</li></ul></div>
+      </div>
+      <div class="mastered" data-fade><span class="label">What I mastered</span><ul><li>Multi-agent orchestration</li><li>Explainable AI</li><li>Human-in-the-loop safety</li><li>RAG grounding with citations</li><li>Leading a 4-person team</li></ul></div>
+    </article>
+  </div>
+</section>
+
+<!-- HACKATHON 2: ReMadina -->
+<section class="award hk" id="remadina" data-chapter="ReMadina" data-shape="5">
+  <div class="shell">
+    <article class="award-card">
+      <div class="hk-top">
+        <div class="rank" data-fade><span class="rank-n">4<sup>th</sup></span><span><b>4th place · International</b><small>AAA Gaming Fest · Senior Game Jam · ALECSO, Tunis · Dec 2026 · open to all Arab countries</small></span></div>
+      </div>
+      <div class="hk-grid">
+        <div>
+          <p class="label acc" data-fade>Hackathon 02 / 04 · Games for sustainable development</p>
+          <h3 data-split>Re<em>Madina</em></h3>
+          <p class="lead" data-fade>A serious game that turns waste into action. Every real piece of waste a citizen scans and sorts with the phone hits a monster in a 3D Tunis medina, and becomes a paid collection mission for informal waste workers. They are guided by <b>Rafiq</b>, a voice AI that speaks Tunisian Darija, so they need no app and no reading.</p>
+          <div class="cta-row" data-fade>
+            <a class="btn btn-ghost" href="https://www.youtube.com/watch?v=CYhmZ8qUDWY" target="_blank" rel="noopener">Watch the video <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="u-link" href="https://github.com/Firas-Bennani/hackathon_gamingproject_FA-CO" target="_blank" rel="noopener">Source code</a>
+          </div>
+        </div>
+        <a class="yt" href="https://www.youtube.com/watch?v=CYhmZ8qUDWY" target="_blank" rel="noopener" data-fade aria-label="Watch the ReMadina video on YouTube">
+          <img src="https://img.youtube.com/vi/CYhmZ8qUDWY/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
+          <span class="yt-play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+          <span class="yt-cap label">Demo video · YouTube</span>
+        </a>
+      </div>
+      <div class="award-grid">
+        <div data-fade><div class="num">0.<span data-count="75">0</span><small>mAP50</small></div><p>YOLO11s waste detector (5 classes) on unseen test images, exported to ONNX for mobile.</p></div>
+        <div data-fade><div class="num"><span data-count="2">0</span><small>models</small></div><p>CLIP gives a second opinion on the detector's weakest class, so the game asks "A or B?" instead of guessing.</p></div>
+        <div data-fade><div class="num"><span data-count="7">0</span><small>scenes</small></div><p>Unity 6 game in C#: role select, missions, boss fight weakened by real kilograms collected, rewards.</p></div>
+        <div data-fade><div class="num"><span data-count="334">0</span><small>tests</small></div><p>Automated tests on the backend and the Rafiq voice agent.</p></div>
+      </div>
+      <div class="ai-eng" data-fade>
+        <div><h4>AI used</h4><ul class="tags"><li>YOLO11s detection</li><li>CLIP zero-shot check</li><li>Voice agent: VAD → Whisper → LLM → TTS</li><li>Fast / deliberate LLM routing</li><li>Fact-checked answers</li><li>n8n event workflows</li></ul></div>
+        <div><h4>Engineering</h4><ul class="tags"><li>Unity 6 · C# · URP</li><li>FastAPI backend · WebSocket</li><li>Pipecat WebRTC voice</li><li>Web platform FR / EN / AR (RTL)</li><li>Docker</li></ul></div>
+      </div>
+      <div class="mastered" data-fade><span class="label">What I mastered</span><ul><li>Unity &amp; C# gameplay ↔ AI API integration</li><li>Real-time voice AI in a low-resource dialect</li><li>Low-latency LLM design</li><li>Spotting a model's weak class and fixing it</li><li>Inclusive product design</li></ul></div>
+    </article>
+  </div>
+</section>
+
+<!-- HACKATHON 3: Hachicha -->
+<section class="award hk" id="hachicha" data-chapter="Hachicha" data-shape="5">
+  <div class="shell">
+    <article class="award-card">
+      <div class="hk-top"><div class="rank alt" data-fade><span class="rank-n">🌊</span><span><b>GREENATHON 1.0 · ENSIT</b><small>Challenge 3 · PosidoniaGuard · Dec 2026 · Team FAC</small></span></div></div>
+      <div class="hk-grid">
+        <div>
+          <p class="label acc" data-fade>Hackathon 03 / 04 · Green AI · Gulf of Gabès</p>
+          <h3 data-split>Hach<em>icha</em></h3>
+          <p class="lead" data-fade>Protecting the seagrass meadows of the Gulf of Gabès (Posidonia oceanica), which store carbon and feed local fisheries, from industrial pollution. A phone inside an underwater drone detects species in real time, a Transformer measures how damaged each plant is, every detection is geolocated in a 3D digital twin and on a map, and 7 AI agents plan the missions and alert the right people.</p>
+          <p class="mine" data-fade><b>My part:</b> YOLO training and INT8 quantization, the severity Transformer, the analysis API, the 7 n8n agents and wiring the whole platform together.</p>
+          <div class="cta-row" data-fade><a class="btn btn-ghost" href="https://github.com/amalmch/projet_hackathon_ensit/tree/plateforme-complete" target="_blank" rel="noopener">Source code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+        <div class="hk-vis" data-fade aria-hidden="true">
+          <svg viewBox="0 0 360 300" class="sonar">
+            <defs><radialGradient id="sea" cx="50%" cy="50%"><stop offset="0" stop-color="#0f2a4a"/><stop offset="1" stop-color="#070b14"/></radialGradient>
+              <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="rgba(94,230,208,0)"/><stop offset="1" stop-color="rgba(94,230,208,.45)"/></linearGradient></defs>
+            <rect width="360" height="300" fill="url(#sea)"/>
+            <g stroke="rgba(124,196,255,.12)"><path d="M0 60H360M0 120H360M0 180H360M0 240H360M60 0V300M120 0V300M180 0V300M240 0V300M300 0V300"/></g>
+            <path d="M20 250 C60 200 90 230 130 190 C170 150 210 190 250 150 C290 115 320 140 345 110" fill="none" stroke="rgba(126,224,176,.35)" stroke-width="18" stroke-linecap="round"/>
+            <g fill="none" stroke="rgba(94,230,208,.25)"><circle cx="180" cy="150" r="40"/><circle cx="180" cy="150" r="80"/><circle cx="180" cy="150" r="120"/></g>
+            <g class="sweep-g"><path d="M180 150 L300 150 A120 120 0 0 0 284.6 91 Z" fill="url(#sweep)"/></g>
+            <g class="pin" style="--d:0s"><circle cx="118" cy="196" r="6" fill="#7ee0b0"/><text x="128" y="212" class="geo">33.91°N 10.11°E · healthy</text></g>
+            <g class="pin" style="--d:1.2s"><circle cx="236" cy="160" r="6" fill="#e8c770"/><text x="200" y="185" class="geo">33.94°N 10.18°E · 23 %</text></g>
+            <g class="pin" style="--d:2.4s"><circle cx="292" cy="118" r="7" fill="#ff5470"/><text x="190" y="108" class="geo">33.97°N 10.21°E · critical</text></g>
+            <text x="12" y="22" class="geo" style="fill:#9aa8c0">GULF OF GABÈS · LIVE DRONE FEED</text>
+          </svg>
+        </div>
+      </div>
+      <div class="award-grid">
+        <div data-fade><div class="num">0.<span data-count="662">0</span><small>mAP50</small></div><p>On 413 test images never seen in training, with 0% confusion between the two seagrass species.</p></div>
+        <div data-fade><div class="num"><span data-count="10">0</span><small>MB</small></div><p>YOLO11s quantized to INT8 TFLite runs on a budget phone and loses only 0.44 pt of mAP50-95.</p></div>
+        <div data-fade><div class="num">0.<span data-count="73">0</span><small>AUC</small></div><p>SegFormer severity Transformer vs human judgment, ± 0.03 over 3 training seeds.</p></div>
+        <div data-fade><div class="num"><span data-count="7">0</span><small>agents</small></div><p>Memory, mission, analysis, pollution, alerts, check-up and experiments, orchestrated in n8n.</p></div>
+      </div>
+      <div class="ai-eng" data-fade>
+        <div><h4>AI used</h4><ul class="tags"><li>YOLO11s species + health models</li><li>SegFormer-B0 Transformer</li><li>Weak supervision · pseudo-masks</li><li>INT8 quantization · ONNX / TFLite</li><li>SAHI tiling study</li><li>7 n8n agents · LLM (Groq / Gemini)</li><li>Sentinel-2 satellite watch</li></ul></div>
+        <div><h4>Engineering</h4><ul class="tags"><li>FastAPI analysis API</li><li>Pixel → GPS geolocation</li><li>Babylon.js 3D twin</li><li>MapLibre map · GeoJSON</li><li>ESP32 buoy · IoT</li><li>On-device energy benchmark</li></ul></div>
+      </div>
+      <div class="mastered" data-fade><span class="label">What I mastered</span><ul><li>Edge AI &amp; quantization</li><li>Transformer segmentation</li><li>Training without labels (weak supervision)</li><li>Green AI: energy per image (2.44 J)</li><li>Geospatial AI</li><li>Multi-seed, honest evaluation</li></ul></div>
+    </article>
+  </div>
+</section>
+
+<!-- HACKATHON 4: Hospital Copilot -->
+<section class="award hk" id="hospital-copilot" data-chapter="Hospital" data-shape="5">
+  <div class="shell">
+    <article class="award-card">
+      <div class="hk-top"><div class="rank alt" data-fade><span class="rank-n">✚</span><span><b>HackCure · Health-tech hackathon</b><small>Clinical decision support · 2026</small></span></div></div>
+      <div class="hk-grid">
+        <div>
+          <p class="label acc" data-fade>Hackathon 04 / 04 · Healthcare AI</p>
+          <h3 data-split>Hospital<em>_Copilot</em></h3>
+          <p class="lead" data-fade>A clinic supervision platform built around a 3D digital twin of the ward. A real room instrumented with a Raspberry Pi 5 and a camera detects falls and discomfort, simulated medical devices stream vital signs, and 6 AI agents propose what to do next. A nurse or doctor always validates before anything happens.</p>
+          <div class="cta-row" data-fade><a class="btn btn-ghost" href="https://github.com/Firas-Bennani/Hospital_copilot" target="_blank" rel="noopener">Source code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+        </div>
+        <div class="hk-vis" data-fade aria-hidden="true">
+          <svg viewBox="0 0 360 300" class="ecg">
+            <rect width="360" height="300" fill="#08101e"/>
+            <g stroke="rgba(94,230,208,.08)"><path d="M0 50H360M0 100H360M0 150H360M0 200H360M0 250H360M40 0V300M80 0V300M120 0V300M160 0V300M200 0V300M240 0V300M280 0V300M320 0V300"/></g>
+            <text x="14" y="26" class="geo" style="fill:#9aa8c0">ROOM 101 · HR 96 · SpO₂ 97 % · 37.8 °C</text>
+            <path class="ecg-line" d="M0 150 H60 L72 150 L80 120 L88 180 L96 90 L106 165 L114 150 H170 L182 150 L190 120 L198 180 L206 90 L216 165 L224 150 H280 L292 150 L300 120 L308 180 L316 90 L326 165 L334 150 H360" fill="none" stroke="#5ee6d0" stroke-width="2.4"/>
+            <g class="alert-g"><rect x="70" y="214" width="220" height="44" rx="6" fill="rgba(255,84,112,.16)" stroke="#ff5470"/><text x="180" y="233" text-anchor="middle" class="geo" style="fill:#ff8a9c">⚠ FALL DETECTED · ROOM 101</text><text x="180" y="249" text-anchor="middle" class="geo" style="fill:#e8eef9">RiskAgent → nurse validates</text></g>
+          </svg>
+        </div>
+      </div>
+      <div class="award-grid">
+        <div data-fade><div class="num"><span data-count="6">0</span><small>agents</small></div><p>Vision, vitals, environment, risk, follow-up and report, orchestrated in n8n with an LLM writing plans and shift reports.</p></div>
+        <div data-fade><div class="num"><span data-count="215">0</span><small>tests</small></div><p>Automated tests, including the full fall → alert → nurse visit → resolved scenario.</p></div>
+        <div data-fade><div class="num"><span data-count="6">0</span><small>roles</small></div><p>Role-based access: owner, doctors, nurse, receptionist, pharmacist.</p></div>
+        <div data-fade><div class="num">FHIR</div><p>HL7 FHIR R4 API, TLS 1.3, AES-256-GCM encryption at rest and pseudonymised data sent to the LLM.</p></div>
+      </div>
+      <div class="ai-eng" data-fade>
+        <div><h4>AI used</h4><ul class="tags"><li>YOLOv8n + ByteTrack</li><li>Temporal fall detection</li><li>Facial discomfort (FER+)</li><li>6 agents · n8n</li><li>LLM risk plans &amp; reports</li><li>Decision support with confidence index</li></ul></div>
+        <div><h4>Engineering</h4><ul class="tags"><li>FastAPI · WebSocket</li><li>Three.js 3D twin</li><li>Raspberry Pi 5 edge</li><li>MQTT · Mosquitto</li><li>HL7 FHIR R4</li><li>Docker Compose</li></ul></div>
+      </div>
+      <div class="mastered" data-fade><span class="label">What I mastered</span><ul><li>Healthcare security &amp; interoperability</li><li>Edge AI on Raspberry Pi</li><li>IoT messaging (MQTT)</li><li>Clinical human-in-the-loop design</li><li>Privacy by design</li></ul></div>
     </article>
   </div>
 </section>
 
 <div class="marquee" aria-hidden="true"><div class="mq" id="mq">
-  <span>AI agents</span><span>Agentic RAG</span><span>Graph neural networks</span><span>Computer vision</span><span>LangGraph</span><span>MLOps</span><span>NVIDIA NIM</span><span>Data science</span>
+  <span>AI agents</span><span>Agentic RAG</span><span>Computer vision</span><span>Edge AI</span><span>Voice AI</span><span>Graph neural networks</span><span>Digital twins</span><span>MLOps</span><span>Unity &amp; C#</span>
 </div></div>
 
 <!-- WORK portal -->
@@ -795,7 +973,7 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
     <div class="shell"><div class="grid12" style="justify-items:center"><div class="col-c">
       <p class="label" data-fade>Selected work</p>
       <h2 class="display" style="font-size:clamp(3rem,8vw,7.5rem);margin:20px auto 0;max-width:14ch" data-split>Models that <em class="acc">actually</em> ship.</h2>
-      <p class="body-lg" style="margin:26px auto 0" data-fade>Four projects, from fraud detection to medical imaging. Scroll slowly: each one plays out as you go.</p>
+      <p class="body-lg" style="margin:26px auto 0" data-fade>Four personal projects, from fraud detection to medical imaging, each with the AI and the engineering behind it. Scroll slowly: each one plays out as you go.</p>
     </div></div></div>
   </div>
 </section>
@@ -810,8 +988,8 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
       <p class="outline-num" data-fade>01</p>
       <div class="meta-row" data-fade><span class="label acc">Project 01 / 04 · FinTech</span><span class="pill"><span class="dot"></span>Open source</span></div>
       <h2 class="display h-chapter" data-split>Anti-money <em class="acc">laundering</em></h2>
-      <p class="body-lg" data-fade>A heterogeneous GNN (HeteroGraphSAGE) that removes more than 95% of false positives, and a LangGraph investigation agent that writes TRACFIN / FinCEN reports. FastAPI microservices on PostgreSQL, Docker and Kubernetes.</p>
-      <ul class="tags" data-fade><li>GNN</li><li>LangGraph</li><li>Neo4j</li><li>Milvus</li><li>NVIDIA NIM</li><li>Kubernetes</li></ul>
+      <p class="body-lg" data-fade>Banks drown in false alerts. I modelled transactions as a heterogeneous graph so a GNN (HeteroGraphSAGE) learns laundering patterns from the relationships between accounts, removing <b style="color:var(--ink)">more than 95% of false positives</b>. A LangGraph agent then investigates each alert and drafts the TRACFIN / FinCEN report. Shipped as FastAPI microservices on PostgreSQL, Docker and Kubernetes.</p>
+      <div class="stack2" data-fade><div><span class="label">AI</span><ul class="tags"><li>Graph neural network</li><li>LangGraph investigation agent</li><li>RAG · Milvus</li><li>NVIDIA NIM</li></ul></div><div><span class="label">Engineering</span><ul class="tags"><li>FastAPI microservices</li><li>PostgreSQL · Neo4j</li><li>Docker · Kubernetes</li></ul></div></div>
       <div class="cta-row" data-fade><a class="btn btn-ghost" href="https://github.com/Firas-Bennani/AML_project-" target="_blank" rel="noopener">View the code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div></div></div>
   </div>
@@ -827,8 +1005,8 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
       <p class="outline-num" data-fade>02</p>
       <div class="meta-row" data-fade><span class="label acc">Project 02 / 04 · Compliance</span><span class="pill"><span class="dot"></span>Open source</span></div>
       <h2 class="display h-chapter" data-split>Agentic RAG for <em class="acc">ESG</em></h2>
-      <p class="body-lg" data-fade>A multi-agent agentic RAG built with LangGraph, LangChain and ChromaDB that reads regulatory texts and generates compliance reports, with continuous evaluation by Ragas.</p>
-      <ul class="tags" data-fade><li>LangGraph</li><li>LangChain</li><li>ChromaDB</li><li>Ragas</li></ul>
+      <p class="body-lg" data-fade>Compliance teams read thousands of pages of CSRD, SFDR and EU Taxonomy. My multi-agent RAG (retriever → analyst → writer) reads them, finds what is covered and what is missing, and writes the compliance report, with every answer checked for faithfulness by Ragas.</p>
+      <div class="stack2" data-fade><div><span class="label">AI</span><ul class="tags"><li>Agentic RAG</li><li>LangGraph multi-agent</li><li>LangChain</li><li>Ragas evaluation</li></ul></div><div><span class="label">Engineering</span><ul class="tags"><li>ChromaDB vector store</li><li>Python</li><li>Report generation</li></ul></div></div>
       <div class="cta-row" data-fade><a class="btn btn-ghost" href="https://github.com/Firas-Bennani/ESG_Agentic_RAG--Regulatory_Compliance_System" target="_blank" rel="noopener">View the code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div></div></div>
   </div>
@@ -844,8 +1022,8 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
       <p class="outline-num" data-fade>03</p>
       <div class="meta-row" data-fade><span class="label acc">Project 03 / 04 · Medical imaging</span><span class="pill"><span class="dot"></span>Open source</span></div>
       <h2 class="display h-chapter" data-split>Skin cancer <em class="acc">detection</em></h2>
-      <p class="body-lg" data-fade>Dermoscopic image classification with VGG16 on TensorFlow / Keras, reaching 88% accuracy, wrapped in a Flask and MySQL web application.</p>
-      <ul class="tags" data-fade><li>VGG16</li><li>TensorFlow</li><li>Keras</li><li>Flask</li><li>MySQL</li></ul>
+      <p class="body-lg" data-fade>Transfer learning on dermoscopic images: VGG16 fine-tuned with TensorFlow / Keras reaches <b style="color:var(--ink)">88% accuracy</b>, served in a Flask web app with a MySQL history, so a clinician uploads an image and gets a result in seconds.</p>
+      <div class="stack2" data-fade><div><span class="label">AI</span><ul class="tags"><li>CNN · VGG16</li><li>Transfer learning</li><li>Medical image classification</li></ul></div><div><span class="label">Engineering</span><ul class="tags"><li>Flask web app</li><li>MySQL</li><li>TensorFlow / Keras</li></ul></div></div>
       <div class="cta-row" data-fade><a class="btn btn-ghost" href="https://github.com/Firas-Bennani/Skin_Cancel" target="_blank" rel="noopener">View the code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div></div></div>
   </div>
@@ -861,8 +1039,8 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
       <p class="outline-num" data-fade>04</p>
       <div class="meta-row" data-fade><span class="label acc">Project 04 / 04 · Vision</span><span class="pill"><span class="dot"></span>Open source</span></div>
       <h2 class="display h-chapter" data-split>Image recognition <em class="acc">(MNIST)</em></h2>
-      <p class="body-lg" data-fade>A Java application (MVC, OOP) with Weka models (Random Forest, Naive Bayes) and a Node.js API: precision above 94% and inference latency under 50 ms.</p>
-      <ul class="tags" data-fade><li>Java</li><li>Weka</li><li>Node.js</li><li>MVC</li></ul>
+      <p class="body-lg" data-fade>Classic machine learning, engineered properly: a Java MVC application with Weka models (Random Forest, Naive Bayes) behind a Node.js API, reaching <b style="color:var(--ink)">precision above 94%</b> with inference under 50 ms.</p>
+      <div class="stack2" data-fade><div><span class="label">AI</span><ul class="tags"><li>Random Forest</li><li>Naive Bayes</li><li>Weka</li></ul></div><div><span class="label">Engineering</span><ul class="tags"><li>Java · OOP · MVC</li><li>Node.js API</li><li>&lt; 50 ms inference</li></ul></div></div>
       <div class="cta-row" data-fade><a class="btn btn-ghost" href="https://github.com/Firas-Bennani/Is-it-3-or-5-" target="_blank" rel="noopener">View the code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div></div></div>
   </div>
@@ -894,14 +1072,17 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
         <p class="label" data-fade>Technical expertise</p>
         <h2 class="display" data-split>The <em class="acc">toolbox.</em></h2>
       </div>
-      <p data-fade>Hover a row. Every tool here has been used on a real project, not just a tutorial.</p>
+      <p data-fade>Hover a row. Everything here was used on a real project, most of it under hackathon pressure. Mainly an AI engineer, with game development (Unity, C#, Blueprints) as a second string.</p>
     </div>
     <div class="skill-list">
-      <div class="skill-row" data-fade><span class="label">01</span><h3>AI / Machine Learning</h3><ul class="tags"><li>Machine Learning</li><li>Deep Learning</li><li>NLP</li><li>LLM</li><li>GenAI</li><li>RAG</li><li>AI agents</li><li>LangGraph</li><li>LangChain</li><li>AutoGen</li><li>GNN</li><li>Computer vision</li><li>PyTorch</li><li>TensorFlow / Keras</li><li>scikit-learn</li></ul></div>
-      <div class="skill-row" data-fade><span class="label">02</span><h3>Data</h3><ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>PySpark</li><li>Dataiku</li><li>Power Query</li><li>A/B testing</li><li>Regression</li><li>Dashboards</li><li>Reporting</li></ul></div>
-      <div class="skill-row" data-fade><span class="label">03</span><h3>MLOps &amp; Cloud</h3><ul class="tags"><li>Docker</li><li>Kubernetes</li><li>CI/CD</li><li>Microservices</li><li>FastAPI</li><li>Git</li><li>Azure OpenAI</li><li>NVIDIA NIM</li></ul></div>
-      <div class="skill-row" data-fade><span class="label">04</span><h3>Databases</h3><ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>Redis</li><li>Neo4j</li><li>Milvus</li><li>ChromaDB</li></ul></div>
-      <div class="skill-row" data-fade><span class="label">05</span><h3>Languages &amp; design</h3><ul class="tags"><li>Python</li><li>Java</li><li>JavaScript</li><li>Node.js</li><li>AngularJS</li><li>UML</li></ul></div>
+      <div class="skill-row" data-fade><span class="label">01</span><h3>AI agents &amp; LLMs</h3><ul class="tags"><li>LangGraph</li><li>LangChain</li><li>AutoGen</li><li>n8n multi-agent</li><li>RAG</li><li>Ragas</li><li>Human-in-the-loop design</li><li>Prompt &amp; token optimisation</li><li>GPT-4 · Azure OpenAI</li><li>Claude</li><li>Gemini</li><li>Groq</li><li>NVIDIA NIM</li></ul></div>
+      <div class="skill-row" data-fade><span class="label">02</span><h3>Computer vision &amp; edge AI</h3><ul class="tags"><li>YOLO11 / YOLOv8</li><li>SegFormer</li><li>CLIP</li><li>ByteTrack</li><li>SAHI</li><li>VGG16</li><li>INT8 quantization</li><li>ONNX</li><li>TFLite</li><li>On-device benchmarking</li></ul></div>
+      <div class="skill-row" data-fade><span class="label">03</span><h3>Machine &amp; deep learning</h3><ul class="tags"><li>PyTorch</li><li>TensorFlow / Keras</li><li>scikit-learn</li><li>Graph neural networks</li><li>Transformers</li><li>NLP</li><li>Isolation Forest</li><li>Weak supervision</li><li>Multi-seed evaluation</li></ul></div>
+      <div class="skill-row" data-fade><span class="label">04</span><h3>Voice AI</h3><ul class="tags"><li>Whisper</li><li>Silero VAD</li><li>Pipecat (WebRTC)</li><li>Text-to-speech</li><li>Dialect conversational agents</li></ul></div>
+      <div class="skill-row" data-fade><span class="label">05</span><h3>Backend, MLOps &amp; IoT</h3><ul class="tags"><li>FastAPI</li><li>WebSockets</li><li>Docker / Compose</li><li>Kubernetes</li><li>CI/CD</li><li>Git</li><li>MQTT</li><li>Raspberry Pi</li><li>ESP32</li><li>HL7 FHIR</li><li>TLS · AES-256 · HMAC</li></ul></div>
+      <div class="skill-row" data-fade><span class="label">06</span><h3>Data &amp; databases</h3><ul class="tags"><li>Pandas</li><li>NumPy</li><li>PySpark</li><li>Dataiku</li><li>Power Query</li><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>Redis</li><li>Neo4j</li><li>Milvus</li><li>ChromaDB</li></ul></div>
+      <div class="skill-row" data-fade><span class="label">07</span><h3>Programming languages</h3><ul class="tags"><li>Python</li><li>C++</li><li>C#</li><li>Java</li><li>JavaScript / TypeScript</li><li>SQL</li></ul></div>
+      <div class="skill-row" data-fade><span class="label">08</span><h3>Game dev &amp; 3D</h3><ul class="tags"><li>Unity (C#)</li><li>Unreal Engine Blueprints</li><li>Three.js</li><li>Babylon.js</li><li>React</li><li>Digital twins</li></ul></div>
     </div>
   </div>
 </section>
@@ -957,7 +1138,7 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
             <rect class="cursor" x="40" y="26" width="2.5" height="6" fill="#e8eef9"/>
             <path d="M24 40l-2 8h16l-2-8" stroke="#a9c8ff" stroke-width="2"/><path d="M16 50h28" stroke="#a9c8ff" stroke-width="2.4" stroke-linecap="round"/>
           </svg></div>
-          <div><span>Competitive programming</span><b>Problem solving</b><small>Algorithms, contests, clean solutions.</small></div>
+          <div><span>Problem solving</span><b>Hackathons, competitive programming</b><small>4 hackathons in 2026, algorithm contests, clean solutions under time pressure.</small></div>
         </div>
         <div class="interest">
           <div class="ico ic-tennis"><svg viewBox="0 0 60 60" fill="none">
@@ -982,7 +1163,7 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
             <rect x="15" y="29" width="6" height="13" fill="#0b1220"/><rect x="26.5" y="29" width="6" height="13" fill="#0b1220"/><rect x="38.5" y="29" width="6" height="13" fill="#0b1220"/>
             <g class="note"><path d="M40 6v14" stroke="#4f8cff" stroke-width="2.4"/><path d="M40 6c4 1 7 3 7 7" stroke="#4f8cff" stroke-width="2.4" fill="none"/><ellipse cx="37" cy="20" rx="4" ry="3" fill="#4f8cff" transform="rotate(-20 37 20)"/></g>
           </svg></div>
-          <div><span>Music</span><b>Instructor · piano, violin, guitar</b><small>Teaching and playing.</small></div>
+          <div><span>Music</span><b>Instructor, piano, violin, guitar</b><small>Teaching and playing.</small></div>
         </div>
       </div>
       <div class="b-card" data-fade>
@@ -1036,9 +1217,9 @@ footer.foot{background:var(--bg);border-top:1px solid var(--line);padding:80px 0
   <div class="shell">
     <p class="f-big" aria-hidden="true">Firas <em>Bennani</em></p>
     <div class="f-grid">
-      <p>AI &amp; Data Science engineering student at ENSTAB. I design and ship GenAI, RAG, agentic and computer-vision systems, from a London internship to an award-winning hackathon project.</p>
+      <p>AI engineer and engineering student at ENSTAB. I design and ship agents, RAG, computer-vision and edge-AI systems, from a London internship to two international hackathon distinctions. Open to AI roles and internships.</p>
       <ul><li class="label">Elsewhere</li><li><a href="https://www.linkedin.com/in/firas-bennani-a57482160/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/Firas-Bennani" target="_blank" rel="noopener">GitHub</a></li><li><a href="mailto:firas.bennani29@gmail.com">Email</a></li></ul>
-      <ul><li class="label">Sections</li><li><a href="#exp-smartovate">Experience</a></li><li><a href="#awards">Awards</a></li><li><a href="#work">Work</a></li><li><a href="#certifications">Certifications</a></li></ul>
+      <ul><li class="label">Sections</li><li><a href="#exp-smartovate">Experience</a></li><li><a href="#awards">Hackathons</a></li><li><a href="#work">Projects</a></li><li><a href="#certifications">Certifications</a></li></ul>
     </div>
     <div class="f-bottom"><span class="label">© 2026 Firas Bennani</span><span class="label">Designed &amp; built AI-native · Tunis</span></div>
   </div>
@@ -1495,11 +1676,11 @@ document.getElementById('brief').addEventListener('submit', e => {
     { k: ['hi', 'hello', 'hey', 'salut', 'bonjour', 'yo', 'good morning', 'bonsoir'], a: "Hey! 👋 I'm mini-Firas, the pocket-sized version of me. Ask me about my projects, experience, the hackathon award, my skills or how to reach the full-size me." },
     { k: ['who are you', 'what are you', 'are you real', 'are you ai', 'bot', 'chatbot', 'qui es tu', 'tu es qui'], a: "I'm mini-Firas: a small assistant that answers with what's on Firas's CV and portfolio. For anything I can't answer, the real Firas is at firas.bennani29@gmail.com." },
     { k: ['thank', 'thanks', 'merci', 'great', 'cool', 'nice', 'awesome', 'super', 'parfait'], a: "Glad that helped! Anything else? Projects, the award, skills, certifications or contact details." },
-    { k: ['who is firas', 'about you', 'about firas', 'yourself', 'introduce', 'presente', 'parle moi de toi', 'summary', 'resume yourself', 'pitch'], a: "I'm Firas Bennani, an AI & Data Science engineering student at ENSTAB (Tunisia). I build AI agents, RAG pipelines and computer-vision models. I interned in agentic AI at Smartovate in London, worked part-time as an AI Engineer at EXDEV, and my team won the Thunders Engineering Excellence Award at the GOMYCODE × NVIDIA × Thunders hackathon in 2026." },
-    { k: ['why hire', 'why should', 'strength', 'strengths', 'pourquoi', 'value', 'what makes you', 'different', 'qualities', 'qualites'], a: "Three reasons: I ship (multi-agent systems in production at Smartovate, 33% time saved), I measure (>95% false positives cut on AML, 88% accuracy on skin cancer), and I lead (team lead of an award-winning hackathon project, vice-president of ACM ENSTAB)." },
+    { k: ['who is firas', 'about you', 'about firas', 'yourself', 'introduce', 'presente', 'parle moi de toi', 'summary', 'resume yourself', 'pitch'], a: "I'm Firas Bennani, an AI engineer and engineering student at ENSTAB (Tunisia). I build AI agents, RAG pipelines, computer-vision and edge-AI systems. I interned in agentic AI at Smartovate in London, worked 10 months as a Data & AI Consultant at EXdev, and in 2026 I earned two international hackathon distinctions: the Thunders Engineering Excellence Award (GOMYCODE × NVIDIA × Thunders) and 4th place across the Arab world with ReMadina. I'm mainly an AI engineer, with game development (Unity, C#, Blueprints) as a second string." },
+    { k: ['why hire', 'why should', 'strength', 'strengths', 'pourquoi', 'value', 'what makes you', 'different', 'qualities', 'qualites'], a: "Three reasons: I ship (20+ AI agents across 5 systems, a multi-agent code-generation system at Smartovate that saved users 33% of their time), I measure (>95% false positives cut on AML, INT8 models benchmarked on a real phone, multi-seed evaluations), and I deliver under pressure (4 hackathons in 2026, 2 international distinctions, team lead)." },
 
     // ---------- award / Industrial_Copilot ----------
-    { k: ['award', 'hackathon', 'win', 'won', 'prize', 'prix', 'gagne', 'thunders', 'gomycode', 'come build'], a: "In September 2026 my team FACM won the Thunders Engineering Excellence Award at \"Come Build with AI\" (GOMYCODE × NVIDIA × Thunders). We built Industrial_Copilot, an AI safety and operations copilot for factories. I was team lead. Project page: " + HACK },
+    { k: ['award', 'hackathon', 'win', 'won', 'prize', 'prix', 'gagne', 'thunders', 'gomycode', 'come build'], a: "Two international distinctions in 2026: the Thunders Engineering Excellence Award at the international hackathon \"Come Build with AI\" (GOMYCODE × NVIDIA × Thunders, Sept 2026) for Industrial_Copilot, where I was team lead, and 4th place at the AAA Gaming Fest Senior Game Jam (ALECSO, Tunis, open to all Arab countries) with ReMadina. Project page: " + HACK },
     { k: ['industrial', 'copilot', 'factory', 'usine', 'plant'], a: "Industrial_Copilot monitors a factory in real time with 6 AI agents (machine, environment, workers, cyber, prediction, recommendation). They correlate evidence instead of reacting to isolated alarms, a RAG-grounded LLM explains each risk with sources, and every risky action needs human approval through n8n. Built on real industrial data with 163 automated tests and a live 3D digital twin." },
     { k: ['six agents', '6 agents', 'which agents', 'agents in', 'multi-agent', 'multi agent'], a: "Industrial_Copilot's 6 agents: machine, environment, workers, cyber, prediction and recommendation, orchestrated by n8n with a 30-second correlation window per zone, so overheating is never confused with fire." },
     { k: ['human in the loop', 'human-in-the-loop', 'approval', 'validation', 'n8n'], a: "Every risky action (stop machine, load shedding, lowering a pressure setpoint) only runs after the owner approves it in an n8n workflow. Conflicting actions are cancelled, and an incident is resolved only once the system verifies the risk is actually falling." },
@@ -1512,16 +1693,27 @@ document.getElementById('brief').addEventListener('submit', e => {
     { k: ['video', 'pitch', 'slides', 'presentation', 'demo', 'source code'], a: "Industrial_Copilot links — 90-second pitch: https://drive.google.com/drive/folders/18JQbQeX1B6HfWPE41SHbvSnmMm0YNg_a · Source code: https://github.com/amalmch/Projet_gomycode- · Slides: https://docs.google.com/presentation/d/19FOxh-0a1S-S0DeBwnyJgvKnXt6oUSxO/edit" },
     { k: ['next step', "what's next", 'future', 'roadmap', 'mqtt', 'opc', 'nim'], a: "Next for Industrial_Copilot: connect to real industrial protocols (MQTT, OPC-UA), run the LLM on-premise with NVIDIA NIM so plant data never leaves the site, and pilot it with a Tunisian industrial SME to measure fewer false alarms and faster response." },
 
+    // ---------- hackathons ----------
+    { k: ['hackathons', 'hackathon list', 'competitions', 'all hackathons', 'participations'], a: "4 hackathons in 2026: Industrial_Copilot (international, Thunders Engineering Excellence Award), ReMadina (4th place, international, all Arab countries), Hachicha / PosidoniaGuard (GREENATHON 1.0, ENSIT) and Hospital_Copilot (HackCure). Each one is a full platform: agents, vision, digital twins, voice or game." },
+    { k: ['remadina', 'remedina', 'medina', 'game jam', 'aaa gaming', 'alecso', 'waste', 'dechet', '4th', 'fourth', '4eme'], a: "ReMadina won 4th place at the AAA Gaming Fest Senior Game Jam (ALECSO, Tunis, Dec 2026, open to all Arab countries). Citizens scan and sort real waste with their phone to fight monsters in a 3D Tunis medina, and each bag becomes a paid mission for informal waste workers, guided by Rafiq, a Darija voice AI. Stack: Unity 6 / C#, YOLO11s + CLIP, FastAPI, n8n, 334 tests. Video: https://www.youtube.com/watch?v=CYhmZ8qUDWY" },
+    { k: ['rafiq', 'darija', 'voice', 'vocal', 'whisper', 'speech', 'tts'], a: "Rafiq is ReMadina's voice copilot in Tunisian Darija: Silero VAD → Whisper large-v3 → an LLM with a fast path for simple turns and a deliberate, fact-checked path for pay and health questions → Darija text-to-speech, streamed over WebRTC with Pipecat. It calls workers who can't read or use apps." },
+    { k: ['hachicha', 'posidonia', 'posidonie', 'seagrass', 'herbier', 'gabes', 'greenathon', 'ensit', 'drone'], a: "Hachicha (PosidoniaGuard), GREENATHON 1.0 at ENSIT: a phone in an underwater drone detects seagrass species with YOLO11s quantized to a 10 MB INT8 model (mAP50 0.662 on 413 unseen images, 0% species confusion), a SegFormer Transformer grades plant damage (AUC 0.73), detections are geolocated in a Babylon.js 3D twin and a map, and 7 n8n agents plan missions and alert authorities. My part: YOLO + quantization, the Transformer, the analysis API, the agents and the integration." },
+    { k: ['edge ai', 'edge ai experience', 'edge', 'quantization', 'quantisation', 'int8', 'tflite', 'onnx', 'on-device', 'energy', 'green ai'], a: "Edge AI is a strength of mine: in Hachicha I quantized YOLO11s to INT8 TFLite (10 MB, only −0.44 pt mAP50-95) and benchmarked it on a Samsung Galaxy A04e: 1.57 s per image, 1.53 W, 2.44 J per image. In Hospital_Copilot the vision runs on a Raspberry Pi 5." },
+    { k: ['hospital', 'hackcure', 'clinic', 'clinique', 'patient', 'nurse', 'fall', 'chute', 'fhir'], a: "Hospital_Copilot (HackCure): a clinic supervision platform around a Three.js 3D twin. A Raspberry Pi 5 room detects falls (YOLOv8n + ByteTrack + temporal analysis) and discomfort, simulated devices stream vitals, and 6 n8n agents (vision, vitals, environment, risk, follow-up, report) propose actions a nurse or doctor validates. Healthcare-grade: HL7 FHIR R4, TLS 1.3, AES-256-GCM, pseudonymised LLM data, 6 roles, 215 tests. Code: https://github.com/Firas-Bennani/Hospital_copilot" },
+    { k: ['game', 'gaming', 'unity', 'c#', 'csharp', 'blueprint', 'unreal', 'jeu', 'jeux'], a: "I'm mainly an AI engineer, but I also have game development skills: Unity with C# and Unreal Engine Blueprints. In ReMadina I integrated a Unity 6 game (7 scenes) with our AI backend: camera scan → YOLO + CLIP → monsters, live boss health from real kilograms collected." },
+    { k: ['c++', 'cpp'], a: "Yes, C++ is part of my toolbox alongside Python (main), C#, Java and JavaScript/TypeScript — mostly for competitive programming and performance-minded code." },
+    { k: ['certificate of', 'internship certificate', 'work certificate', 'certificat de travail', 'attestation de stage', 'attestation', 'reference', 'recommendation', 'proof of work', 'verify'], a: "Both professional experiences have official certificates on the site: Smartovate internship certificate (docs/Smartovate_internship_certificate.pdf) and EXdev work certificate (docs/EXdev_work_certificate.pdf)." },
+
     // ---------- experience ----------
-    { k: ['experience', 'work history', 'job', 'jobs', 'career', 'parcours', 'emploi', 'worked', 'travaille'], a: "Three roles so far: Agentic AI Intern at Smartovate (London, Jun–Aug 2026), AI Engineer & Data Consultant at EXDEV (part-time, Sep 2025 – Jun 2026) and Web Developer at SBcom (part-time, Jun–Jul 2025)." },
-    { k: ['smartovate', 'london', 'londres', 'internship', 'intern', 'stage', 'autogen'], a: "At Smartovate (London, June–August 2026) I was an Agentic AI Intern. I built a 3-agent system (planner, coder, reviewer) on AutoGen and Azure OpenAI GPT-4 to automate data analysis, reporting and debugging, with a Streamlit interface and sandboxed code execution in Docker. Delivered over 4 agile sprints with prompt and token-cost optimisation: users saved 33% of their time." },
+    { k: ['experience', 'work history', 'job', 'jobs', 'career', 'parcours', 'emploi', 'worked', 'travaille'], a: "Three roles so far: Agentic AI Intern at Smartovate Ltd (London, July–August 2026), Data & AI Consultant at EXdev Business (part-time, hybrid, Sep 2025 – Jun 2026) and Web Developer at SBcom (part-time, Jun–Jul 2025). Both certificates are linked in the Experience section." },
+    { k: ['smartovate', 'london', 'londres', 'internship', 'intern', 'stage', 'autogen'], a: "At Smartovate Ltd (London, July–August 2026) I was an Agentic AI Intern. I built a collaborative multi-agent system for AI-assisted code generation: planner, coder and reviewer agents on AutoGen and Azure OpenAI GPT-4, with a Streamlit interface and sandboxed code execution in Docker. Delivered over 4 agile sprints with prompt and token-cost optimisation: users saved 33% of their time. The internship certificate is on the site (docs/Smartovate_internship_certificate.pdf)." },
     { k: ['planner', 'coder', 'reviewer', 'streamlit', 'azure', 'gpt-4', 'gpt4'], a: "The Smartovate system had 3 agents: a planner that breaks down the task, a coder that writes and runs code in a Docker sandbox, and a reviewer that checks results. Built on AutoGen + Azure OpenAI (GPT-4) with a Streamlit front end." },
-    { k: ['exdev', 'consultant', 'banking', 'bank', 'banque', 'healthcare', 'health', 'sante', 'multimodal'], a: "At EXDEV (Sep 2025 – Jun 2026, part-time) I was an AI Engineer & Data Consultant: I architected and deployed production-ready GenAI and multimodal systems for banking and healthcare, and automated complex data analysis to cut operational processing times." },
+    { k: ['exdev', 'consultant', 'banking', 'bank', 'banque', 'healthcare', 'health', 'sante', 'multimodal'], a: "At EXdev Business (Bizerte, Sep 2025 – Jun 2026, part-time and hybrid) I was a Data & AI Consultant in the development team: I helped design and evolve the AI components of a medical application, and handled part of the data work for a banking application (data preparation, structuring, analysis). The work certificate is on the site (docs/EXdev_work_certificate.pdf)." },
     { k: ['sbcom', 'web developer', 'developpeur web', 'gradio', 'html'], a: "At SBcom (June–July 2025, part-time) I was a Web Developer: Python, HTML and JavaScript for backend logic, with Gradio-based frontends for intelligent interfaces." },
 
     // ---------- projects ----------
-    { k: ['project', 'projects', 'projet', 'projets', 'portfolio', 'built', 'realisations'], a: "My projects: Industrial_Copilot (hackathon award winner), an Anti-Money-Laundering system with GNNs, an agentic RAG for ESG compliance, skin cancer detection with VGG16 (88%), and handwritten digit recognition (MNIST) in Java/Weka. Ask me about any of them!" },
-    { k: ['best project', 'strongest', 'favorite', 'favourite', 'prefere', 'proudest', 'fier'], a: "Industrial_Copilot is the one I'm proudest of: 6 cooperating agents, human-in-the-loop safety, predictive prevention, and it won the Thunders Engineering Excellence Award. On the solo side, the AML GNN project (>95% false positives removed)." },
+    { k: ['project', 'projects', 'projet', 'projets', 'portfolio', 'built', 'realisations'], a: "Hackathon platforms: Industrial_Copilot (international award), ReMadina (4th place, international), Hachicha (seagrass monitoring with edge AI) and Hospital_Copilot (clinical decision support). Personal projects: Anti-Money-Laundering with GNNs, an agentic RAG for ESG compliance, skin cancer detection with VGG16 (88%) and MNIST recognition in Java/Weka. Ask me about any of them!" },
+    { k: ['best project', 'strongest', 'favorite', 'favourite', 'prefere', 'proudest', 'fier'], a: "Industrial_Copilot is the one I'm proudest of: 6 cooperating agents, human-in-the-loop safety, predictive prevention, and an international award. Close second: Hachicha, for the edge-AI work (10 MB INT8 model benchmarked on a real phone). On the solo side, the AML GNN project (>95% false positives removed)." },
     { k: ['aml', 'anti-money', 'money laundering', 'blanchiment', 'fraud', 'fraude', 'tracfin', 'fincen'], a: "My AML project: a heterogeneous graph neural network (HeteroGraphSAGE) that removes more than 95% of false positives, and a LangGraph investigation agent that writes TRACFIN / FinCEN reports. FastAPI microservices on PostgreSQL, Docker and Kubernetes, with Neo4j, Milvus and NVIDIA NIM. Code: https://github.com/Firas-Bennani/AML_project-" },
     { k: ['gnn', 'graph neural', 'graphsage', 'neo4j', 'why graph'], a: "Money laundering hides in relationships between accounts, not in single transactions, so I modelled the data as a heterogeneous graph and used HeteroGraphSAGE. It removed more than 95% of the false positives a rules engine produces." },
     { k: ['esg', 'csrd', 'sfdr', 'taxonomy', 'compliance', 'conformite', 'regulatory', 'reglementaire'], a: "ESG Agentic RAG: a multi-agent RAG built with LangGraph, LangChain and ChromaDB that reads regulatory texts and generates compliance reports, with continuous evaluation by Ragas. Code: https://github.com/Firas-Bennani/ESG_Agentic_RAG--Regulatory_Compliance_System" },
@@ -1532,7 +1724,7 @@ document.getElementById('brief').addEventListener('submit', e => {
     { k: ['finance', 'fintech', 'financial', 'financier'], a: "In finance: the AML project (GNN + LangGraph agent for TRACFIN/FinCEN reports) and GenAI systems for banking at EXDEV." },
 
     // ---------- skills ----------
-    { k: ['skill', 'skills', 'stack', 'tech', 'technologies', 'competences', 'tools', 'outils'], a: "Core stack — AI: Python, PyTorch, TensorFlow/Keras, scikit-learn, LangGraph, LangChain, AutoGen, GNNs. Data: Pandas, NumPy, PySpark, Dataiku, Power Query. MLOps: Docker, Kubernetes, CI/CD, FastAPI, Git. Databases: PostgreSQL, MySQL, SQLite, Redis, Neo4j, Milvus, ChromaDB. Cloud & models: Azure OpenAI, NVIDIA NIM." },
+    { k: ['skill', 'skills', 'stack', 'tech', 'technologies', 'competences', 'tools', 'outils'], a: "Core stack — Languages: Python, C++, C#, Java, JavaScript/TypeScript. AI: PyTorch, TensorFlow/Keras, scikit-learn, LangGraph, LangChain, AutoGen, n8n agents, GNNs, YOLO, SegFormer, CLIP, Whisper. Game dev: Unity (C#), Unreal Blueprints. Data: Pandas, NumPy, PySpark, Dataiku, Power Query. MLOps: Docker, Kubernetes, CI/CD, FastAPI, Git. Databases: PostgreSQL, MySQL, SQLite, Redis, Neo4j, Milvus, ChromaDB. Cloud & models: Azure OpenAI, NVIDIA NIM." },
     { k: ['rag', 'retrieval', 'vector', 'milvus', 'chroma', 'chromadb', 'embedding'], a: "I've built RAG in three projects: Industrial_Copilot (LLM grounded in safety procedures, citing sources), the ESG agentic RAG (LangGraph + ChromaDB, evaluated with Ragas) and the AML investigation agent (Milvus). I also hold NVIDIA's \"Building RAG Agents with LLMs\" certificate." },
     { k: ['agent', 'agents', 'agentic', 'langgraph', 'langchain', 'llm'], a: "Agents are my focus: AutoGen multi-agent system at Smartovate, LangGraph agents for AML investigations and ESG compliance, and 6 n8n-orchestrated agents in Industrial_Copilot. LLMs used: GPT-4 (Azure OpenAI), Groq gpt-oss-120b, Gemini, and NVIDIA NIM." },
     { k: ['mlops', 'docker', 'kubernetes', 'k8s', 'deploy', 'deploiement', 'ci/cd', 'production', 'cloud'], a: "MLOps: Docker, Kubernetes, CI/CD, microservices with FastAPI, Git; cloud models via Azure OpenAI and NVIDIA NIM. The AML system runs as FastAPI microservices on Docker + Kubernetes." },
@@ -1553,8 +1745,8 @@ document.getElementById('brief').addEventListener('submit', e => {
     { k: ['association', 'club', 'volunteer', 'benevole', 'leadership', 'acm', 'jci', 'youth'], a: "Associations: vice-president & trainer at ACM ENSTAB (workshops, events, community), secretary general at JCI Zarzouna (volunteer actions), and external vice-president at the Youth Club of LP Bizerte (educational and cultural activities)." },
     { k: ['hobby', 'hobbies', 'interest', 'interests', 'loisir', 'passion', 'free time', 'fun'], a: "Off-screen: competitive programming (problem solving), tennis (coach, player and umpire) and music — I teach and play piano, violin and guitar." },
     { k: ['tennis', 'sport', 'racket', 'raquette'], a: "Tennis is a big one for me: I play, I coach and I umpire — every side of the net." },
-    { k: ['music', 'musique', 'piano', 'violin', 'violon', 'guitar', 'guitare'], a: "I'm a music instructor: piano, violin and guitar." },
-    { k: ['competitive programming', 'problem solving', 'algorithm', 'algorithme', 'leetcode', 'codeforces'], a: "Competitive programming is how I train problem solving: algorithms, contests and clean solutions. I also run programming workshops at ACM ENSTAB." },
+    { k: ['music', 'musique', 'piano', 'violin', 'violon', 'guitar', 'guitare'], a: "Music instructor, piano, violin and guitar." },
+    { k: ['competitive programming', 'problem solving', 'algorithm', 'algorithme', 'leetcode', 'codeforces'], a: "Problem solving is what I do for fun: hackathons (4 in 2026) and competitive programming. I also run programming workshops at ACM ENSTAB." },
     { k: ['language', 'languages', 'langue', 'langues', 'speak', 'parle', 'french', 'english', 'german', 'arabic', 'francais', 'anglais', 'allemand', 'arabe'], a: "Arabic (native), French (C2, TCF), English (C1) and German (A2)." },
 
     // ---------- contact & practical ----------
@@ -1587,6 +1779,7 @@ document.getElementById('brief').addEventListener('submit', e => {
   const linkify = s => esc(s)
     .replace(/(https?:\/\/[^\s]+?)([.,)]?(\s|$))/g, '<a href="$1" target="_blank" rel="noopener" style="color:var(--acc-2);word-break:break-all">$1</a>$2')
     .replace(/([\w.+-]+@[\w-]+(?:\.[\w-]+)+)/g, '<a href="mailto:$1" style="color:var(--acc-2)">$1</a>')
+    .replace(/(docs\/[\w.-]+\.pdf)/g, '<a href="$1" target="_blank" rel="noopener" style="color:var(--acc-2)">$1</a>')
     .replace(/(Firas_Bennani_CV\.pdf)/g, '<a href="$1" target="_blank" rel="noopener" style="color:var(--acc-2)">$1</a>');
   const add = (t, who) => {
     if (who === 'bot') { const r = document.createElement('div'); r.className = 'row-bot'; r.innerHTML = `<span class="av">${tpl}</span>`; const m = document.createElement('div'); m.className = 'msg bot'; m.innerHTML = linkify(t); r.appendChild(m); body.appendChild(r); }
@@ -1602,7 +1795,7 @@ document.getElementById('brief').addEventListener('submit', e => {
   };
 
   /* suggestions with a close (×) button and a 💡 toggle to bring them back */
-  const suggestions = ['What award did you win?', 'Tell me about Smartovate', 'Your strongest project?', 'What is your stack?', 'How can I contact you?'];
+  const suggestions = ['Why should we hire you?', 'Your hackathon awards?', 'Tell me about Smartovate', 'Edge AI experience?', 'How can I contact you?'];
   const sg = document.getElementById('sugg'), sgToggle = document.getElementById('suggToggle');
   suggestions.forEach(s => { const b = document.createElement('button'); b.type = 'button'; b.textContent = s; b.onclick = () => answer(s); sg.appendChild(b); });
   const x = document.createElement('button'); x.type = 'button'; x.className = 'sugg-x'; x.setAttribute('aria-label', 'Hide suggestions'); x.title = 'Hide suggestions'; x.textContent = '×';
